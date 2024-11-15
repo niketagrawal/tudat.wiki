@@ -1,7 +1,8 @@
-This page describes the Bump Version Workflow implemented for the Tudat repository to automate the process of version management and tagging. This workflow eliminates the need for manual intervention, ensuring consistency and efficiency in the versioning process.
-Overview
+This page describes the Bump Version Workflow implemented for the tudat repository to automate the process of bumping the dev version number and creating new dev release of the tudat conda package. 
 
-The workflow is a GitHub Action that triggers nightly at a specified time. Its primary role is to check for recent activity on the develop branch of the Tudat repository and automatically handle version bumping and tagging if new commits are detected.
+### Overview
+
+The workflow is a GitHub Action that triggers nightly at 01:00 CET. It checks for any new recent commits on the develop branch of the tudat repository and automatically handle version bumping if new commits are detected.
 
 ### Key Features
 
@@ -42,8 +43,8 @@ This automated tagging process ensures that the Tudat-Feedstock repository detec
 
 ### Workflow Execution
 
-    Detection: The workflow detects new commits on the develop branch.
-    Version Update: The version file is updated, committed, and tagged.
-    Push Changes: The updated version and tag are pushed to the Tudat repository.
+1. Detection: The workflow detects new commits on the develop branch.
+2. Version Update: The version file is updated, committed, and tagged.
+3. Push Changes: The updated version and tag are pushed to the Tudat repository.
 
 
