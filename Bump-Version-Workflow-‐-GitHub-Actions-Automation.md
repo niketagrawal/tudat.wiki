@@ -5,9 +5,9 @@ This page describes the Bump Version Workflow implemented for the tudat reposito
 
 1. **Trigger**: The workflow is triggered automatically at 01:00 AM CET every day. 
 
-2. **Action**: After the workflow is triggered, tt checks for any new commits on the develop branch of the tudat repository in the last 24 hours. If there are new commits detected, the following actions are performed in order:
-   1. Bump version in tudat: The dev version number in version and .bumpversion.cfg file is bumped, a tag is created, and a commit with that tag and the new version number is pushed to the tudat repository.
-   2. Bump dev version in tudat-feedstock: The dev version number in meta.yml of tudat-feedstock is bumped, a commit and a tag is created and pushed to the tudat-feedstock repository. This commit on the develop branch of tudat-feedstock triggers the azure pipelines resulting in the creation of a tudat dev conda package with this version number. 
+2. **Action**: After the workflow is triggered, tt checks for any new commits on the develop branch of the tudat repository in the last 24 hours. If there are new commits detected, the following actions are performed:
+   1. Bump version in tudat: Bump the dev version number, create a tag, and push the tag and the bump version commit to the develop branch of the tudat repository
+   2. Bump dev version in tudat-feedstock: Bump the version number, create a tag, and push the tag and the bump version commit to the develop branch of the tudat-feedstock repository. This commit on the develop branch of tudat-feedstock triggers the azure pipelines resulting in the creation of a tudat dev conda package with this version number. 
 
 
 ### Workflow implementation details
