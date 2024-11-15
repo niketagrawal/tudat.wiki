@@ -16,7 +16,8 @@ This page describes the Bump Version Workflow implemented for the tudat reposito
 
 -  The workflow lives in the master branch, but performs write actions on the develop branch. This is because GitHub requires scheduled GitHub action workflows to be implemented in the default branch. 
 
-- **Personal Access Token**: Since the workflow makes commits to another repository (tudat-feedstock) in the tudat-team organization, it uses a Personal access token. This token can be found in ... 
+- **Personal Access Token**: This GitHub Actions workflow uses a personal access token to bump version, create a tag, and push the tag to tudat-feedstock repository. 
+
 
 
 
